@@ -16,7 +16,7 @@
 
 ## Phase 2
 
-*Run giveaways of 100 whitelists for first 100 discord members
+*Run giveaways of 111 whitelists for first 111 discord members
 
 *Host Twitter Spaces and live streams (giveaway 30 NFTS plus poap NFTS)
 
