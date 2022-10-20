@@ -5,9 +5,9 @@
 
 ​*Launch Website
 
-​*Reach 1000 Followers
+​*Reach 1111 Followers
 
-​*Reach 1000 Discord Members
+​*Reach 1111 Discord Members
 
 *Official Whitelist
 
