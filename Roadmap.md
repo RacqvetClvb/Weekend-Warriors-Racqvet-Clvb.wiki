@@ -5,9 +5,7 @@
 
 ​*Launch Website
 
-​*Reach 1111 Followers
 
-​*Reach 1111 Discord Members
 
 *Official Whitelist
 
@@ -15,6 +13,10 @@
 
 
 ## Phase 2
+
+​*Reach 1111 Followers
+
+​*Reach 1111 Discord Members
 
 *Run giveaways of 111 whitelists for first 111 discord members
 
