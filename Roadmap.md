@@ -30,6 +30,8 @@
 
 *Launch on secondary markets
 
+*Plan meetup at NFT conventions
+
 
 ## Phase 3
 
@@ -42,7 +44,7 @@
 
 *Release 2nd Drop
 
-*Plan meetup at NFT conventions
+
 
  
 
